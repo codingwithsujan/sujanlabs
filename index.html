@@ -1,12 +1,107 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>SujanLabs</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sujan — student and aspiring web developer.">
+  <title>Sujan | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Welcome to SujanLabs!</h1>
-    <h2>Ideas. Code. Creation.</h2>
-    <p>My web development journey starts here.</p>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#home">sujan<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-contact">Contact me ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> STUDENT · ASPIRING WEB DEVELOPER</p>
+        <h1>Hi, I'm <span>Sujan.</span><br> I build things<br>for the web.</h1>
+        <p class="hero-text">I’m learning, experimenting, and building projects one step at a time. Welcome to my little corner of the internet.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/codingwithsujan" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <span>Based in Nepal</span>
+        </div>
+      </div>
+      <div class="hero-art photo-art" aria-label="Portrait of Sujan">
+        <div class="photo-frame">
+          <img src="sujan-photo.png" alt="Sujan standing outdoors in a black hoodie with mountains in the background">
+        </div>
+        <span class="float-tag tag-one">curious mind ✦</span>
+        <span class="float-tag tag-two">&lt; code /&gt;</span>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>A little about me<span>.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">I'm a student who enjoys technology, design, and solving problems through code.</p>
+        <div class="about-detail">
+          <p>Currently, I’m growing my skills in web development and programming through practice, personal projects, and continuous learning.</p>
+          <p>This portfolio is where I’ll share what I’m working on, what I’m learning, and the things I create along the way.</p>
+          <a class="text-link" href="https://github.com/codingwithsujan" target="_blank" rel="noreferrer">Visit my GitHub <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>What I'm learning<span>.</span></h2></div>
+        <div class="skill-list">
+          <div class="skill"><span class="skill-no">01</span><div><h3>HTML & CSS</h3><p>Building and styling responsive web pages.</p></div><span class="skill-arrow">↗</span></div>
+          <div class="skill"><span class="skill-no">02</span><div><h3>JavaScript</h3><p>Learning to make websites interactive.</p></div><span class="skill-arrow">↗</span></div>
+          <div class="skill"><span class="skill-no">03</span><div><h3>C / C++</h3><p>Practising programming fundamentals and logic.</p></div><span class="skill-arrow">↗</span></div>
+          <div class="skill"><span class="skill-no">04</span><div><h3>Git & GitHub</h3><p>Tracking code and sharing projects.</p></div><span class="skill-arrow">↗</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading project-heading"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I've made<span>.</span></h2></div><p class="heading-note">A few projects from my learning journey. More coming soon.</p></div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-visual visual-one"><span class="visual-label">01 — WEB</span><div class="browser"><div class="browser-dots">● ● ●</div><div class="browser-lines"><i></i><i></i><i></i></div></div></div>
+          <div class="project-info"><div><h3>Personal Website</h3><p>A simple space to share my work and ideas.</p></div><span class="project-number">01</span></div>
+          <p class="project-tech">HTML · CSS · RESPONSIVE DESIGN</p>
+          <a class="text-link" href="https://github.com/codingwithsujan" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-two"><span class="visual-label">02 — PROGRAMMING</span><div class="code-window"><span>#include &lt;iostream&gt;</span><br><span>int main() {</span><br><b>&nbsp; // keep learning</b><br><span>&nbsp; return 0;</span><br><span>}</span></div></div>
+          <div class="project-info"><div><h3>C++ Graphics Practice</h3><p>Experiments with drawing and simple animation.</p></div><span class="project-number">02</span></div>
+          <p class="project-tech">C++ · GRAPHICS · LOGIC</p>
+          <a class="text-link" href="https://github.com/codingwithsujan" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+        </article>
+      </div>
+      <p class="edit-note">Replace these sample project descriptions and links with your real project details.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">04 / CONTACT</p>
+        <h2>Have an idea?<br><span>Let's connect.</span></h2>
+        <p>I'm open to learning, collaborating, and connecting with people who build interesting things.</p>
+        <a class="button light-button" href="mailto:your-email@example.com">Send me an email ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container"><a class="logo" href="#home">sujan<span>.</span></a><p>Designed & built with curiosity.</p><a href="#home">Back to top ↑</a><small>© <span id="year"></span> Sujan</small></footer>
+  <script src="script.js"></script>
 </body>
 </html>
